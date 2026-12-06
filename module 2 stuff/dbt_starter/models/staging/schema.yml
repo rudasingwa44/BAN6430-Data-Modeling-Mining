@@ -1,0 +1,26 @@
+version: 2
+
+models:
+  - name: stg_customer_purchases
+    description: "Cleaned customer purchase history (one row per customer)."
+    columns:
+      - name: cust_id
+        description: "Unique customer identifier."
+        tests:
+          - not_null
+          - unique
+      - name: product
+        tests:
+          - not_null
+          - accepted_values:
+              values: ['Laptop', 'Headphones', 'Keyboard', 'Mouse', 'Monitor', 'Webcam', 'Docking Station']
+      - name: rating
+        tests:
+          - accepted_values:
+              values: [1, 2, 3, 4, 5]
+              quote: false
+      - name: advertising_channel
+        tests:
+          - not_null
+          - accepted_values:
+              values: ['Google', 'Facebook', 'LinkedIn', 'Email', 'Referral', 'Unknown']

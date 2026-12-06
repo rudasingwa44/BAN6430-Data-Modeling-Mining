@@ -1,0 +1,7 @@
+ban6430:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: ban6430.duckdb
+      threads: 1

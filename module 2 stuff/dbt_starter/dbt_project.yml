@@ -1,0 +1,12 @@
+name: 'ban6430'
+version: '1.0.0'
+config-version: 2
+profile: 'ban6430'
+
+model-paths: ["models"]
+seed-paths: ["seeds"]
+
+models:
+  ban6430:
+    staging:
+      +materialized: table

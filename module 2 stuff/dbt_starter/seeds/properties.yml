@@ -1,0 +1,15 @@
+version: 2
+
+seeds:
+  - name: module2_customer_purchases_raw
+    description: "Raw customer purchasing history as supplied by the marketing manager."
+    config:
+      column_types:
+        custID: varchar
+        custName: varchar
+        Age: varchar
+        Product: varchar
+        DatePurchased: varchar
+        Price: varchar
+        RatingOfProduct: varchar
+        AdvertisingAgency: varchar

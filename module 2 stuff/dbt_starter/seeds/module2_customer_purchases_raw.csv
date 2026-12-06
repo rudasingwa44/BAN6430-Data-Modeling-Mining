@@ -1,0 +1,28 @@
+custID,custName,Age,Product,DatePurchased,Price,RatingOfProduct,AdvertisingAgency
+C001, john smith ,34,Laptop,2021-03-15,"$1,200.00",5,Google
+C002,MARY JONES,28,laptop,15/03/2021,1200,4,google ads
+C003,Ahmed Khan,thirty,Head Phones,"March 5, 2021",89.99,5,Facebook
+C004,lucy WANG,41,LAPTOP ,2021/07/20,1150.5,3,facebook
+C005,Peter Obi,0,Keyboard,2021-04-01,45,6,FB
+C006,Sara Ali,,Mouse,2021-04-01,-25,4,LinkedIn
+C007,david cohen,52,Monitor,2021-05-11,300.00,2,linkedin
+C008,  Grace Lee,29,Lap top,2021-05-12,,5,Email
+C009,tom hardy,199,Laptop,2021-13-40,950,4,referral
+C010,NINA PATEL,36,Headphones,2021-06-02,90,5,GOOGLE 
+C011,john smith,-3,Webcam,2021-06-15,abc,3,Google
+C012,Omar Farouk,45,Monitor,2021-06-15,300,10,Facebook
+C013,Ellen Ripley,31,Keyboard ,2021-07-01,0,4,
+C014,kevin hart,27,mouse,01/07/2021,25.00,5,Email
+C015,Zoe Zhang,38,Laptop,2021-07-04,"1,300",1,LinkedIn
+C016,Bruce WAYNE,,Head phones,"July 9, 2021",89.9,5,facebook 
+C017,Alice Brown,33,Docking Station,2021-07-10,199.99,4,Google
+C018,mohammed sy,49,Monitor,2021-07-11,310,3,referral
+C019,Rania Nabil,26,Keyboard,2021-07-12,45,5,Email
+C020,Chris Paul,,Laptop,2021/07/15,1250,4,FB
+C001, john smith ,34,Laptop,2021-03-15,"$1,200.00",5,Google
+C007,David Cohen,52,Monitor,2021-05-11,305,2,LinkedIn
+C021,Fatima Zahra,30,Webcam,2021-07-18,79.99,5,Google
+C022,henry ford,,Mouse,2021-07-18,25,,Email
+C023,Ivy Nguyen,44,Laptop,2021-07-19,1199,4,Facebook
+C024,Jack Ma,,Monitor,2021-07-20,300,3,referral
+C025,kelly rowland,39,Headphones,2021-07-21,95,5,GOOGLE
