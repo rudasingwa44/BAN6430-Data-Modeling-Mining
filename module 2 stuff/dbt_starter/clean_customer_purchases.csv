@@ -1,0 +1,26 @@
+cust_id,cust_name,age,product,date_purchased,price,rating,advertising_channel
+C001,John Smith,34,Laptop,2021-03-15,1200.00,5,Google
+C002,Mary Jones,28,Laptop,2021-03-15,1200.00,4,Google
+C003,Ahmed Khan,30,Headphones,2021-03-05,89.99,5,Facebook
+C004,Lucy Wang,41,Laptop,2021-07-20,1150.50,3,Facebook
+C005,Peter Obi,,Keyboard,2021-04-01,45.00,,Facebook
+C006,Sara Ali,,Mouse,2021-04-01,,4,LinkedIn
+C007,David Cohen,52,Monitor,2021-05-11,305.00,2,LinkedIn
+C008,Grace Lee,29,Laptop,2021-05-12,,5,Email
+C009,Tom Hardy,,Laptop,,950.00,4,Referral
+C010,Nina Patel,36,Headphones,2021-06-02,90.00,5,Google
+C011,John Smith,,Webcam,2021-06-15,,3,Google
+C012,Omar Farouk,45,Monitor,2021-06-15,300.00,,Facebook
+C013,Ellen Ripley,31,Keyboard,2021-07-01,,4,Unknown
+C014,Kevin Hart,27,Mouse,2021-07-01,25.00,5,Email
+C015,Zoe Zhang,38,Laptop,2021-07-04,1300.00,1,LinkedIn
+C016,Bruce Wayne,,Headphones,2021-07-09,89.90,5,Facebook
+C017,Alice Brown,33,Docking Station,2021-07-10,199.99,4,Google
+C018,Mohammed Sy,49,Monitor,2021-07-11,310.00,3,Referral
+C019,Rania Nabil,26,Keyboard,2021-07-12,45.00,5,Email
+C020,Chris Paul,,Laptop,2021-07-15,1250.00,4,Facebook
+C021,Fatima Zahra,30,Webcam,2021-07-18,79.99,5,Google
+C022,Henry Ford,,Mouse,2021-07-18,25.00,,Email
+C023,Ivy Nguyen,44,Laptop,2021-07-19,1199.00,4,Facebook
+C024,Jack Ma,,Monitor,2021-07-20,300.00,3,Referral
+C025,Kelly Rowland,39,Headphones,2021-07-21,95.00,5,Google
